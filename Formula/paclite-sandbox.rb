@@ -1,30 +1,30 @@
 class PacliteSandbox < Formula
   desc "Test fixture for Paclite's live MCP suite. Not real software."
   homepage "https://github.com/jtippett/paclite-sandbox"
-  version "1.0.0"
+  version "1.1.0"
   license "Unlicense"
 
   on_macos do
     on_arm do
-      url "https://github.com/jtippett/paclite-sandbox/releases/download/v1.0.0/paclite-sandbox-1.0.0-darwin-arm64.tar.gz"
-      sha256 "bfb71fc21cc07c89b4365eebabd0f2ca86f12625abbf9d0bfd3c99161baff9f4"
+      url "https://github.com/jtippett/paclite-sandbox/releases/download/v1.1.0/paclite-sandbox-1.1.0-darwin-arm64.tar.gz"
+      sha256 "535547a3ca6c94dd9b0024cf562707a7fe9e668dd63cccbc5d7ce56870564ea8"
     end
 
     on_intel do
-      url "https://github.com/jtippett/paclite-sandbox/releases/download/v1.0.0/paclite-sandbox-1.0.0-darwin-amd64.tar.gz"
-      sha256 "bfb71fc21cc07c89b4365eebabd0f2ca86f12625abbf9d0bfd3c99161baff9f4"
+      url "https://github.com/jtippett/paclite-sandbox/releases/download/v1.1.0/paclite-sandbox-1.1.0-darwin-amd64.tar.gz"
+      sha256 "535547a3ca6c94dd9b0024cf562707a7fe9e668dd63cccbc5d7ce56870564ea8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jtippett/paclite-sandbox/releases/download/v1.0.0/paclite-sandbox-1.0.0-linux-arm64.tar.gz"
-      sha256 "bfb71fc21cc07c89b4365eebabd0f2ca86f12625abbf9d0bfd3c99161baff9f4"
+      url "https://github.com/jtippett/paclite-sandbox/releases/download/v1.1.0/paclite-sandbox-1.1.0-linux-arm64.tar.gz"
+      sha256 "535547a3ca6c94dd9b0024cf562707a7fe9e668dd63cccbc5d7ce56870564ea8"
     end
 
     on_intel do
-      url "https://github.com/jtippett/paclite-sandbox/releases/download/v1.0.0/paclite-sandbox-1.0.0-linux-amd64.tar.gz"
-      sha256 "bfb71fc21cc07c89b4365eebabd0f2ca86f12625abbf9d0bfd3c99161baff9f4"
+      url "https://github.com/jtippett/paclite-sandbox/releases/download/v1.1.0/paclite-sandbox-1.1.0-linux-amd64.tar.gz"
+      sha256 "535547a3ca6c94dd9b0024cf562707a7fe9e668dd63cccbc5d7ce56870564ea8"
     end
   end
 
